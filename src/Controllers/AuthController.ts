@@ -48,6 +48,7 @@ export const login = async (req: LoginRequest, res: Response): Promise<Response>
       return sendValidationError(res, validation.error!);
     }
 
+    
     const { email, password } = req.body;
 
     // Login user
